@@ -41,11 +41,11 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "zed-i18n";
-  version = "1.29.3-i18n.1";
+  version = "1.30.2-i18n.1";
 
   src = fetchurl {
     url = "https://github.com/LI-NA/zed-i18n/releases/download/v${finalAttrs.version}/zed-i18n-linux-x86_64.tar.gz";
-    hash = "sha256-y1tNV08VWam1QBgiDyOVlEfL9B+Rj4DwwfdGSBUnNeE=";
+    hash = "sha256-4vozHBrNwQ+R4mau01K9sKg63a65dqPsFqLNSiGUpSA=";
   };
 
   nativeBuildInputs = [
